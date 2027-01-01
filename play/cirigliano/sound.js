@@ -1,0 +1,19 @@
+// All sound is made here, live: wind, water, birds, crickets, a bell, and a slow harp that never repeats itself.
+let C,out,rev,wind,river,nextNote=0,nextBird=0,nextCrick=0,on=false,low=false;const LEVEL=()=>on?(low?.3:.85):0;
+// the end of the noise is blended into its start, so the loop has no click; 11 s keeps it from sounding like a pattern
+const noiseBuf=()=>{const n=C.sampleRate*11|0,f=C.sampleRate*.5|0,b=C.createBuffer(1,n,C.sampleRate),d=b.getChannelData(0),x=new Float32Array(n+f);let l=0;for(let i=0;i<n+f;i++){l=(l+.02*(Math.random()*2-1))/1.02;x[i]=l*3.2}for(let i=0;i<n;i++){const k=i/f;d[i]=i<f?x[i]*Math.sqrt(k)+x[n+i]*Math.sqrt(1-k):x[i]}return b};
+const loop=(type,f,q)=>{const s=C.createBufferSource();s.buffer=noiseBuf();s.loop=true;const b=C.createBiquadFilter();b.type=type;b.frequency.value=f;b.Q.value=q;const g=C.createGain();g.gain.value=0;s.connect(b).connect(g).connect(out);s.start();return{g:g.gain,f:b.frequency}};
+export function start(){if(C){C.resume();toggle(true);return}try{C=new(window.AudioContext||window.webkitAudioContext)({latencyHint:'playback'})}catch{return}
+  out=C.createGain();out.gain.value=0;out.connect(C.destination);const n=C.sampleRate*4,b=C.createBuffer(2,n,C.sampleRate);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,2.6)}rev=C.createConvolver();rev.buffer=b;const w=C.createGain();w.gain.value=.5;rev.connect(w).connect(out);
+  wind=loop('lowpass',420,.4);river=loop('bandpass',900,.5);toggle(true);nextNote=C.currentTime+1.2;nextBird=C.currentTime+2}
+export function toggle(v){on=v;if(C)out.gain.setTargetAtTime(LEVEL(),C.currentTime,v?.5:.15);return on}
+// lets narrate.js lower the music while the voice speaks
+window.__cirDuck=v=>{if(low===!!v)return;low=!!v;if(C&&on)out.gain.setTargetAtTime(LEVEL(),C.currentTime,.4)};
+const tone=(f,t,a,d,g,type='sine',p=0)=>{const o=C.createOscillator(),e=C.createGain(),s=C.createStereoPanner();o.type=type;o.frequency.value=f;s.pan.value=p;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+a);e.gain.exponentialRampToValueAtTime(1e-4,t+a+d);o.connect(e).connect(s);s.connect(rev);s.connect(out);o.start(t);o.stop(t+a+d+.1)};
+const SC=[146.83,174.61,196,220,261.63,293.66,349.23,392,440,523.25];let deg=4;
+export function bell(){if(!C||!on)return;const t=C.currentTime+.05;[[1,.09,5],[2.01,.05,3.5],[2.76,.035,2.4],[5.4,.012,1.2],[.5,.05,6]].forEach(([m,g,d])=>tone(261.6*m,t,.004,d,g))}
+export function chime(){if(!C||!on)return;const t=C.currentTime;[523.25,659.25,783.99,1046.5].forEach((f,i)=>tone(f,t+i*.11,.01,1.8,.05))}
+export function tick(dRiver,night,sway){if(!C||!on)return;const t=C.currentTime;wind.g.setTargetAtTime(.16+.12*sway,t,1);wind.f.setTargetAtTime(330+260*sway,t,1);river.g.setTargetAtTime(.5*Math.exp(-dRiver/22),t,.4);
+  if(t>nextNote){deg=Math.max(0,Math.min(SC.length-1,deg+[-2,-1,-1,1,1,2,3,-3][Math.random()*8|0]));const p=Math.random()*1.2-.6;tone(SC[deg],t+.02,.012,3.4,.055,'triangle',p);tone(SC[deg]*2,t+.02,.01,1.6,.012,'sine',p);if(Math.random()<.35)tone(SC[Math.max(0,deg-3)],t+.05,.4,5,.03,'sine',-p);if(Math.random()<.12)[SC[0]/2,SC[3]/2].forEach(f=>tone(f,t,2.2,6,.05));nextNote=t+[.7,1.05,1.4,2.1,3.2][Math.random()*5|0]}
+  if(t>nextBird&&night<.6){const p=Math.random()*1.8-.9,f=2300+Math.random()*1900;for(let i=0,n=2+Math.random()*5|0;i<n;i++){const o=C.createOscillator(),e=C.createGain(),s=C.createStereoPanner(),k=t+i*.13;s.pan.value=p;o.frequency.setValueAtTime(f*(1+Math.random()*.2),k);o.frequency.exponentialRampToValueAtTime(f*(.75+Math.random()*.6),k+.09);e.gain.setValueAtTime(0,k);e.gain.linearRampToValueAtTime(.014,k+.02);e.gain.linearRampToValueAtTime(0,k+.1);o.connect(e).connect(s);s.connect(rev);s.connect(out);o.start(k);o.stop(k+.12)}nextBird=t+1.5+Math.random()*6}
+  if(t>nextCrick&&night>.3){for(let i=0;i<3;i++)tone(4300,t+i*.045,.006,.03,.008*night,'sine',.5);nextCrick=t+.55+Math.random()*.5}}

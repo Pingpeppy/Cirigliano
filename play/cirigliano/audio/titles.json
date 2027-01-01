@@ -1,0 +1,281 @@
+{
+ "note": "Story titles and flight lines, used by narrate.js to tell which clips belong to what is on screen.",
+ "stories": [
+  {
+   "id": "stop1",
+   "en": [
+    "A name left in the valley"
+   ],
+   "it": [
+    "Un nome rimasto nella valle"
+   ]
+  },
+  {
+   "id": "stop2",
+   "en": [
+    "The first written line"
+   ],
+   "it": [
+    "La prima riga scritta"
+   ]
+  },
+  {
+   "id": "stop3",
+   "en": [
+    "Three knights, four servants"
+   ],
+   "it": [
+    "Tre cavalieri, quattro inservienti"
+   ]
+  },
+  {
+   "id": "stop4",
+   "en": [
+    "Stone from its own hill"
+   ],
+   "it": [
+    "La pietra della sua collina"
+   ]
+  },
+  {
+   "id": "stop5",
+   "en": [
+    "The oval tower"
+   ],
+   "it": [
+    "La torre ovale"
+   ]
+  },
+  {
+   "id": "stop6",
+   "en": [
+    "Oil, wheat, wine and flax"
+   ],
+   "it": [
+    "Olio, grano, vino e lino"
+   ]
+  },
+  {
+   "id": "stop7",
+   "en": [
+    "Brigands in the oak woods"
+   ],
+   "it": [
+    "Briganti nei boschi di querce"
+   ]
+  },
+  {
+   "id": "stop8",
+   "en": [
+    "The quiet doors"
+   ],
+   "it": [
+    "Le porte silenziose"
+   ]
+  },
+  {
+   "id": "stop9",
+   "en": [
+    "The lights come back on"
+   ],
+   "it": [
+    "Le luci si riaccendono"
+   ]
+  },
+  {
+   "id": "gate",
+   "en": [
+    "The estate of Caerellius"
+   ],
+   "it": [
+    "Il fondo di Cerellio"
+   ]
+  },
+  {
+   "id": "mosaic",
+   "en": [
+    "A floor of small stones"
+   ],
+   "it": [
+    "Un pavimento di piccole pietre"
+   ]
+  },
+  {
+   "id": "bakery",
+   "en": [
+    "The bakery"
+   ],
+   "it": [
+    "Il forno"
+   ]
+  },
+  {
+   "id": "dolia",
+   "en": [
+    "Jars in the ground"
+   ],
+   "it": [
+    "Giare nella terra"
+   ]
+  },
+  {
+   "id": "shrine",
+   "en": [
+    "A shrine for the road"
+   ],
+   "it": [
+    "Un’edicola per la strada"
+   ]
+  },
+  {
+   "id": "tavern",
+   "en": [
+    "The tavern at Acinello"
+   ],
+   "it": [
+    "La taverna di Acinello"
+   ]
+  },
+  {
+   "id": "cross",
+   "en": [
+    "Bishops, then monks"
+   ],
+   "it": [
+    "Prima i vescovi, poi i monaci"
+   ]
+  },
+  {
+   "id": "font",
+   "en": [
+    "Saints in the Mother Church"
+   ],
+   "it": [
+    "Santi nella Chiesa Madre"
+   ]
+  },
+  {
+   "id": "quarry",
+   "en": [
+    "The quarry"
+   ],
+   "it": [
+    "La cava"
+   ]
+  },
+  {
+   "id": "aia",
+   "en": [
+    "The threshing floor"
+   ],
+   "it": [
+    "L’aia"
+   ]
+  },
+  {
+   "id": "grotta",
+   "en": [
+    "The good brigand"
+   ],
+   "it": [
+    "Il brigante buono"
+   ]
+  },
+  {
+   "id": "camp",
+   "en": [
+    "A fire in the woods"
+   ],
+   "it": [
+    "Un fuoco nel bosco"
+   ]
+  },
+  {
+   "id": "slide",
+   "en": [
+    "Where the hill moved"
+   ],
+   "it": [
+    "Dove la collina si mosse"
+   ]
+  },
+  {
+   "id": "castle",
+   "en": [
+    "Barons at the door"
+   ],
+   "it": [
+    "Baroni alla porta"
+   ]
+  },
+  {
+   "id": "chapel",
+   "en": [
+    "Chapel of the Addolorata"
+   ],
+   "it": [
+    "La cappella dell’Addolorata"
+   ]
+  },
+  {
+   "id": "supper",
+   "en": [
+    "What is for supper"
+   ],
+   "it": [
+    "Cosa c’è per cena"
+   ]
+  },
+  {
+   "id": "straw",
+   "en": [
+    "The funeral of Carnival"
+   ],
+   "it": [
+    "Il funerale del Carnevale"
+   ]
+  },
+  {
+   "id": "name",
+   "en": [
+    "A name that travelled"
+   ],
+   "it": [
+    "Un nome che ha viaggiato"
+   ]
+  },
+  {
+   "id": "romeo",
+   "en": [
+    "From this hill to Alfa Romeo"
+   ],
+   "it": [
+    "Da questa collina all’Alfa Romeo"
+   ]
+  },
+  {
+   "id": "now",
+   "en": [
+    "The village now"
+   ],
+   "it": [
+    "Il paese oggi"
+   ]
+  },
+  {
+   "id": "flight",
+   "en": [
+    "South, past Rome and Naples, to the instep of the Italian boot.",
+    "This is Basilicata. The Romans called it Lucania.",
+    "Rivers run down from the Apennines to the Ionian Sea, and old roads climbed beside them.",
+    "Above the valley of the Sauro, 656 metres up, sits Cirigliano."
+   ],
+   "it": [
+    "Verso sud, oltre Roma e Napoli, fino al collo del piede dello Stivale.",
+    "Questa è la Basilicata. I Romani la chiamavano Lucania.",
+    "Dagli Appennini i fiumi scendono verso il Mar Ionio, e accanto a loro salivano le antiche strade.",
+    "Sopra la valle del Sauro, a 656 metri d’altezza, sorge Cirigliano."
+   ]
+  }
+ ]
+}

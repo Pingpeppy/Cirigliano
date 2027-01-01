@@ -1,0 +1,383 @@
+{
+ "note": "Narration lines for A walk through Cirigliano. Clip 0 of each story is its title, then one clip per paragraph. Taken from story.js, story.it.js and the flight lines on Jan 1 2027.",
+ "stories": [
+  {
+   "id": "stop1",
+   "en": [
+    "A name left in the valley",
+    "The village carries a Roman name. Old records recall a praedium cerellianum, the estate of one Caerellius, said to be a soldier rewarded with land. Another theory points to Caelianum, a post station on the Via Herculia.",
+    "No Roman building survives here, so this estate is imagined from farms found nearby. Step off the road and look around."
+   ],
+   "it": [
+    "Un nome rimasto nella valle",
+    "Il paese porta un nome romano. Antiche carte ricordano un praedium cerellianum, il fondo di un certo Cerellio (Caerellius), che si dice fosse un soldato ricompensato con della terra. Un’altra ipotesi rimanda a Caelianum, una stazione di posta sulla via Herculia.",
+    "Qui non resta nessun edificio romano, quindi questa villa è immaginata sul modello delle fattorie trovate nei dintorni. Lascia la strada e guardati intorno."
+   ]
+  },
+  {
+   "id": "stop2",
+   "en": [
+    "The first written line",
+    "A papal bull of 1060, confirming the diocese of Tricarico, gives the village its earliest known mention.",
+    "The diocese was moving from the Greek rite to the Latin one. In the middle of that great change, someone wrote down a small place on a hill."
+   ],
+   "it": [
+    "La prima riga scritta",
+    "Una bolla papale del 1060, che conferma la diocesi di Tricarico, contiene la più antica menzione conosciuta del paese.",
+    "La diocesi stava passando dal rito greco a quello latino. Nel mezzo di quel grande cambiamento, qualcuno annotò un piccolo luogo su una collina."
+   ]
+  },
+  {
+   "id": "stop3",
+   "en": [
+    "Three knights, four servants",
+    "Under the Normans a man named Pagano held Cirigliano. The fief owed the crown three knights and four servants.",
+    "Stretches of old wall and tower still stand in the village. Some think their roots are Roman. This gate is imagined. Go through."
+   ],
+   "it": [
+    "Tre cavalieri, quattro inservienti",
+    "Sotto i Normanni Cirigliano apparteneva a un certo Pagano. Il feudo doveva alla corona tre militi, cioè cavalieri, e quattro inservienti.",
+    "In paese restano ancora tratti di antiche mura e torri. Alcuni pensano che abbiano radici romane. Questa porta è immaginata. Attraversala."
+   ]
+  },
+  {
+   "id": "stop4",
+   "en": [
+    "Stone from its own hill",
+    "Plaster or no plaster, nearly every house here is built of stone quarried close by.",
+    "The Mother Church of the Assunta stands at the top of the village and dates to the 16th century. The stone font inside is older still, from the 15th."
+   ],
+   "it": [
+    "La pietra della sua collina",
+    "Intonacata o no, quasi ogni casa qui è costruita con pietra cavata poco lontano.",
+    "La Chiesa Madre dell’Assunta sorge in cima al paese e risale al XVI secolo. Il fonte battesimale in pietra, all’interno, è ancora più antico: è del XV."
+   ]
+  },
+  {
+   "id": "stop5",
+   "en": [
+    "The oval tower",
+    "The castle was built in 1593 over the remains of a late Byzantine one. Its oval tower still gives the village its outline.",
+    "Sources disagree on when the Formica family arrived. The town says they bought the fief in 1593. Another account has the Coppola family paying 13,000 ducats for the castle in 1595, and the Formica following around 1750."
+   ],
+   "it": [
+    "La torre ovale",
+    "Il castello fu costruito nel 1593 sui resti di un castello tardobizantino. La sua torre ovale disegna ancora il profilo del paese.",
+    "Le fonti non concordano su quando arrivarono i Formica. Secondo il Comune acquistarono il feudo nel 1593. Un altro racconto vuole che i Coppola pagassero 13.000 ducati per il castello nel 1595, e che i Formica subentrassero intorno al 1750."
+   ]
+  },
+  {
+   "id": "stop6",
+   "en": [
+    "Oil, wheat, wine and flax",
+    "Plague came in 1656 and left the village much smaller. Slowly, the terraces filled again.",
+    "A report of 1736 describes a healthy town between two valleys, living on oil, wheat, wine and flax. Seventy years later feudal rule was abolished, and the age of barons closed."
+   ],
+   "it": [
+    "Olio, grano, vino e lino",
+    "La peste arrivò nel 1656 e lasciò il paese molto più piccolo. Lentamente, i terrazzamenti tornarono a riempirsi.",
+    "Una relazione del 1736 descrive una cittadina dall’aria salubre tra due valli, che viveva di olio, grano, vino e lino. Settant’anni dopo la feudalità fu abolita, e l’età dei baroni si chiuse."
+   ]
+  },
+  {
+   "id": "stop7",
+   "en": [
+    "Brigands in the oak woods",
+    "Carmine Crocco and José Borjes came with their band to disarm the national guard. They stayed a couple of hours, then moved on to Gorgoglione. The town's own history says they sacked the place. Others say they were welcomed.",
+    "The chapel in the boulder belongs to another brigand, and a kinder story. Walk up to its door."
+   ],
+   "it": [
+    "Briganti nei boschi di querce",
+    "Carmine Crocco e José Borjes arrivarono con la loro banda per disarmare la Guardia Nazionale. Si fermarono un paio d’ore, poi ripartirono per Gorgoglione. La storia scritta dal Comune dice che saccheggiarono il paese. Altri dicono che furono accolti bene.",
+    "La cappella nel masso appartiene a un altro brigante, e a una storia più gentile. Sali fino alla sua porta."
+   ]
+  },
+  {
+   "id": "stop8",
+   "en": [
+    "The quiet doors",
+    "Almost 1,600 people lived here at the end of the 1800s. Then the factories of the north called, and house by house, families packed and left.",
+    "In 1973 a great landslide took vineyards and olive groves and damaged many buildings. Today about 280 people live here, the fewest of any town in the province of Matera.",
+    "The name travelled too. Cirigliano is also a surname, usually traced to this village and still one of the common ones in Basilicata. Look for it carved in stone, where one lamp is lit."
+   ],
+   "it": [
+    "Le porte silenziose",
+    "Alla fine dell’Ottocento qui vivevano quasi 1.600 persone. Poi chiamarono le fabbriche del Nord e, casa dopo casa, le famiglie fecero le valigie e partirono.",
+    "Nel 1973 una grande frana si portò via vigneti e uliveti e danneggiò molti edifici. Oggi qui vivono circa 280 persone: è il comune meno popoloso della provincia di Matera.",
+    "Anche il nome ha viaggiato. Cirigliano è pure un cognome, di solito ricondotto a questo paese e ancora tra i più diffusi in Basilicata. Cercalo inciso nella pietra, dove è accesa una lampada."
+   ]
+  },
+  {
+   "id": "stop9",
+   "en": [
+    "The lights come back on",
+    "On 22 February 2026 the town bought its castle from the Formica family. After centuries in private hands it belongs to everyone, with plans to make it a place for culture.",
+    "Each Carnival, neighbours walk these lanes dressed as the twelve months and the four seasons. Twelve ribbons fly for them here. Stay as long as you like."
+   ],
+   "it": [
+    "Le luci si riaccendono",
+    "Il 22 febbraio 2026 il Comune ha acquistato il castello dalla famiglia Formica. Dopo secoli in mani private appartiene a tutti, e si pensa di farne un luogo di cultura.",
+    "A ogni Carnevale, gli abitanti percorrono questi vicoli travestiti dai dodici mesi e dalle quattro stagioni. Qui sventolano dodici nastri per loro. Resta quanto vuoi."
+   ]
+  },
+  {
+   "id": "gate",
+   "en": [
+    "The estate of Caerellius",
+    "The words over the porch read praedium cerellianum, the Latin name behind Cirigliano. Red below and pale above, with a deep tiled porch: that was how a comfortable Roman farmhouse met the road."
+   ],
+   "it": [
+    "Il fondo di Cerellio",
+    "Le parole sopra il portico dicono praedium cerellianum, il nome latino da cui viene Cirigliano. Rossa in basso e chiara in alto, con un profondo portico coperto di tegole: così una comoda casa di campagna romana si affacciava sulla strada."
+   ]
+  },
+  {
+   "id": "mosaic",
+   "en": [
+    "A floor of small stones",
+    "Fine floors reached even these hills. A coloured Roman mosaic was found at Calle, near Tricarico, and is now in the museum at Matera. A farm villa near Calciano had a banquet hall floored in cut stone and mosaic."
+   ],
+   "it": [
+    "Un pavimento di piccole pietre",
+    "Pavimenti raffinati arrivavano anche su queste colline. A Calle, vicino a Tricarico, è stato trovato un mosaico romano a colori, oggi nel museo di Matera. Una villa rustica vicino a Calciano aveva una sala da banchetto pavimentata con pietra tagliata e mosaico."
+   ]
+  },
+  {
+   "id": "bakery",
+   "en": [
+    "The bakery",
+    "Tradition says travellers from Heraclea, on the coast, had two places to rest: the bakery at Cirigliano and the tavern at Acinello.",
+    "Grain went in at the top of the hourglass mill and came out as flour below. Round loaves were scored so they could be broken by hand."
+   ],
+   "it": [
+    "Il forno",
+    "La tradizione racconta che i viaggiatori in arrivo da Eraclea, sulla costa, avevano due luoghi di sosta: il forno di Cirigliano e la taverna di Acinello.",
+    "Il grano entrava dall’alto nella macina a clessidra e usciva in basso come farina. Le pagnotte rotonde venivano incise perché si potessero spezzare a mano."
+   ]
+  },
+  {
+   "id": "dolia",
+   "en": [
+    "Jars in the ground",
+    "Roman estates in this part of Italy made their own oil and wine. Big clay jars called dolia were sunk to the shoulders to keep the contents cool.",
+    "Oil, wine and wheat are still the first words in the report on Cirigliano written in 1736."
+   ],
+   "it": [
+    "Giare nella terra",
+    "Le ville romane di questa parte d’Italia producevano il proprio olio e il proprio vino. Grandi giare di terracotta chiamate dolia venivano interrate fino alle spalle per tenere fresco il contenuto.",
+    "Olio, vino e grano sono ancora le prime parole della relazione su Cirigliano scritta nel 1736."
+   ]
+  },
+  {
+   "id": "shrine",
+   "en": [
+    "A shrine for the road",
+    "The Via Herculia crossed inland Lucania from north to south. Its name probably comes from the emperor Maximian, who styled himself Herculius, after Hercules. A small wayside shrine like this one is imagined."
+   ],
+   "it": [
+    "Un’edicola per la strada",
+    "La via Herculia attraversava la Lucania interna da nord a sud. Il nome viene probabilmente dall’imperatore Massimiano, che si faceva chiamare Erculio, da Ercole. Una piccola edicola votiva lungo la strada come questa è immaginata."
+   ]
+  },
+  {
+   "id": "tavern",
+   "en": [
+    "The tavern at Acinello",
+    "The second stop on the old road, remembered beside the bakery. Nothing more is recorded of it, so this one is imagined."
+   ],
+   "it": [
+    "La taverna di Acinello",
+    "La seconda sosta sull’antica strada, ricordata insieme al forno. Non se ne sa altro, quindi questa è immaginata."
+   ]
+  },
+  {
+   "id": "cross",
+   "en": [
+    "Bishops, then monks",
+    "Papal documents of 1060 and 1123 place the village under the bishop of Tricarico. By 1131 it belonged to the abbey of Montescaglioso, far down toward the coast."
+   ],
+   "it": [
+    "Prima i vescovi, poi i monaci",
+    "Documenti papali del 1060 e del 1123 pongono il paese sotto il vescovo di Tricarico. Nel 1131 apparteneva all’abbazia di Montescaglioso, molto più giù verso la costa."
+   ]
+  },
+  {
+   "id": "font",
+   "en": [
+    "Saints in the Mother Church",
+    "The church has three naves and was largely remade in the 1700s. One local account says it was once about twice as long, until the rock under it gave way. The two pale storeys on top of the bell tower were added in 1973. Old carved wooden saints keep it company: San Giacomo, the Magdalene and the Immacolata.",
+    "On 25 July, San Giacomo leaves by this door and is carried through the lanes. Afterwards everybody eats."
+   ],
+   "it": [
+    "Santi nella Chiesa Madre",
+    "La chiesa ha tre navate ed è stata in gran parte rifatta nel Settecento. Secondo un racconto locale un tempo era lunga circa il doppio, finché la roccia sottostante non cedette. I due piani chiari in cima al campanile furono aggiunti nel 1973. Le fanno compagnia antiche statue lignee di santi: San Giacomo, la Maddalena e l’Immacolata.",
+    "Il 25 luglio San Giacomo esce da questa porta e viene portato in processione per i vicoli. Poi si mangia tutti insieme."
+   ]
+  },
+  {
+   "id": "quarry",
+   "en": [
+    "The quarry",
+    "Cirigliano stone comes from quarries near the village and is still worked by local craftsmen. The masons who built these streets hardly had to leave them."
+   ],
+   "it": [
+    "La cava",
+    "La pietra di Cirigliano viene da cave vicine al paese ed è ancora lavorata dagli artigiani del posto. Gli scalpellini che costruirono queste strade quasi non dovevano allontanarsene."
+   ]
+  },
+  {
+   "id": "aia",
+   "en": [
+    "The threshing floor",
+    "Wheat was trodden and tossed on a round stone floor where the breeze could carry off the chaff. The flax beside it became thread, then sheets, then a dowry."
+   ],
+   "it": [
+    "L’aia",
+    "Il grano veniva pestato e lanciato in aria su un’aia rotonda di pietra, dove la brezza poteva portare via la pula. Il lino lì accanto diventava filo, poi lenzuola, poi corredo."
+   ]
+  },
+  {
+   "id": "grotta",
+   "en": [
+    "The good brigand",
+    "Donato Grosso was born in Avigliano in 1845, turned outlaw young, and was arrested in 1868. He studied in prison at Trapani and was freed by an amnesty in 1887.",
+    "He came to Cirigliano to oversee road works, taught the village children, and is said to have carved this place of prayer into the rock. He married here and died in 1937, aged 91. The blackboard and bench outside imagine his school.",
+    "The real chapel stands in the woods outside the village, about 2 km from the castle. On the last Sunday of May the statue of the Madonna is carried out to it. On 15 August she comes home to the village by torchlight."
+   ],
+   "it": [
+    "Il brigante buono",
+    "Donato Grosso nacque ad Avigliano nel 1845, si diede alla macchia da giovane e fu arrestato nel 1868. Studiò in carcere a Trapani e fu liberato grazie a un’amnistia nel 1887.",
+    "Venne a Cirigliano per sorvegliare i lavori stradali, insegnò ai bambini del paese e si dice che abbia scavato nella roccia questo luogo di preghiera. Qui si sposò e morì nel 1937, a 91 anni. La lavagna e la panca qui fuori sono una ricostruzione immaginaria della sua scuola.",
+    "La vera cappella, la Madonna della Grotta, si trova nel bosco fuori dal paese, a circa 2 km dal castello. L’ultima domenica di maggio la statua della Madonna vi viene portata in processione. Il 15 agosto torna in paese alla luce delle fiaccole."
+   ]
+  },
+  {
+   "id": "camp",
+   "en": [
+    "A fire in the woods",
+    "After Italy was unified in 1861, these forests hid armed bands. Some were outlaws, some were former soldiers of the fallen kingdom, many were hungry farm workers. José Borjes, a Spanish general, had come to lead them. He was shot in December that year."
+   ],
+   "it": [
+    "Un fuoco nel bosco",
+    "Dopo l’Unità d’Italia, nel 1861, questi boschi nascondevano bande armate. Alcuni erano fuorilegge, alcuni ex soldati del regno caduto, molti braccianti affamati. José Borjes, un generale spagnolo, era venuto a guidarli. Fu fucilato nel dicembre di quell’anno."
+   ]
+  },
+  {
+   "id": "slide",
+   "en": [
+    "Where the hill moved",
+    "The landslide of 1973 destroyed many vineyards and olive groves and damaged many buildings. For a farming village already losing its young people, it was a second blow."
+   ],
+   "it": [
+    "Dove la collina si mosse",
+    "La frana del 1973 distrusse molti vigneti e uliveti e danneggiò molti edifici. Per un paese di contadini che già perdeva i suoi giovani, fu un secondo colpo."
+   ]
+  },
+  {
+   "id": "castle",
+   "en": [
+    "Barons at the door",
+    "The village changed hands many times: Marra, Sanfelice, Rocco, Muscettola, Coppola, Villani, Formica. Feudal rule ended in 1806. The last lord, Giovanni Formica, died in this palace in 1816.",
+    "The palace was reworked in the 1800s. Its records cannot agree whether that was 1842, 1843 or 1852."
+   ],
+   "it": [
+    "Baroni alla porta",
+    "Il paese cambiò padrone molte volte: Marra, Sanfelice, Rocco, Muscettola, Coppola, Villani, Formica. La feudalità finì nel 1806. L’ultimo signore, Giovanni Formica, morì in questo palazzo nel 1816.",
+    "Il palazzo fu rimaneggiato nell’Ottocento. Le sue carte non concordano sulla data: 1842, 1843 o 1852."
+   ]
+  },
+  {
+   "id": "chapel",
+   "en": [
+    "Chapel of the Addolorata",
+    "Our Lady of Sorrows has her own small chapel against the castle. The Formica family built it at the end of the 1500s, and it keeps a 17th-century Pietà."
+   ],
+   "it": [
+    "La cappella dell’Addolorata",
+    "La Madonna Addolorata ha una piccola cappella tutta sua, addossata al castello. La costruì la famiglia Formica alla fine del Cinquecento, e custodisce una Pietà del Seicento."
+   ]
+  },
+  {
+   "id": "supper",
+   "en": [
+    "What is for supper",
+    "Letratte, a hand-cut pasta. Cavatelli with a sauce of pezzente sausage. Rafanata, a fritter of horseradish and cheese, made around Carnival. Chestnut panzerotti to finish."
+   ],
+   "it": [
+    "Cosa c’è per cena",
+    "Letratte, una pasta tagliata a mano. Cavatelli al sugo di salsiccia pezzente. Rafanata, una frittata di rafano e formaggio, che si prepara intorno al Carnevale. E per finire, panzerotti di castagne."
+   ]
+  },
+  {
+   "id": "straw",
+   "en": [
+    "The funeral of Carnival",
+    "The parade sets out through the old centre with twelve months, four seasons and a mock funeral for Carnival himself. Quaremma, who is Lent, walks behind his coffin.",
+    "At the end a straw figure takes his place on the bonfire, and winter is over."
+   ],
+   "it": [
+    "Il funerale del Carnevale",
+    "La sfilata parte dal centro storico con i dodici mesi, le quattro stagioni e un finto funerale per il Carnevale in persona. Quaremma, la Quaresima, cammina dietro la sua bara.",
+    "Alla fine un fantoccio di paglia prende il suo posto sul falò, e l’inverno è finito."
+   ]
+  },
+  {
+   "id": "name",
+   "en": [
+    "A name that travelled",
+    "The surname Cirigliano most likely began with someone from this village. A place makes a useful name once you have left it. One surname list for the village itself does not even have it in the top ten.",
+    "Around it, the name is everywhere. Cognomix counts about 783 Cirigliano families in Italy, 408 of them in Basilicata. In Castelsaraceno, some 30 km to the south-west, it is the most common surname of all.",
+    "Then came the ships. One index of arrivals in the United States from 1830 to 1912 finds 71 people named Cirigliano. Fifteen came from Laurenzana, nine from Rotondella, eight from Potenza and four from Tricarico."
+   ],
+   "it": [
+    "Un nome che ha viaggiato",
+    "Il cognome Cirigliano nacque molto probabilmente da qualcuno originario di questo paese. Un luogo diventa un nome utile una volta che lo si è lasciato. Un elenco dei cognomi del paese stesso non lo mette nemmeno tra i primi dieci.",
+    "Intorno, invece, il nome è ovunque. Cognomix conta circa 783 famiglie Cirigliano in Italia, 408 delle quali in Basilicata. A Castelsaraceno, circa 30 km a sud-ovest, è il cognome più diffuso in assoluto.",
+    "Poi vennero le navi. Un indice degli arrivi negli Stati Uniti dal 1830 al 1912 trova 71 persone di nome Cirigliano. Quindici venivano da Laurenzana, nove da Rotondella, otto da Potenza e quattro da Tricarico."
+   ]
+  },
+  {
+   "id": "romeo",
+   "en": [
+    "From this hill to Alfa Romeo",
+    "Nicola Romeo, the engineer behind the second half of the name Alfa Romeo, had family roots here. His grandfather left Cirigliano for Montalbano Jonico. His father Maurizio was born there, lost his parents as a boy, became a schoolteacher and moved near Naples.",
+    "Nicola was born in 1876 and took over the car maker A.L.F.A. in 1915. The suitcase is imagined."
+   ],
+   "it": [
+    "Da questa collina all’Alfa Romeo",
+    "Nicola Romeo, l’ingegnere a cui si deve la seconda metà del nome Alfa Romeo, aveva radici familiari qui. Suo nonno lasciò Cirigliano per Montalbano Jonico. Suo padre Maurizio nacque lì, perse i genitori da ragazzo, diventò maestro elementare e si trasferì vicino a Napoli.",
+    "Nicola nacque nel 1876 e nel 1915 prese le redini della casa automobilistica A.L.F.A. La valigia è immaginata."
+   ]
+  },
+  {
+   "id": "now",
+   "en": [
+    "The village now",
+    "At the start of 2026 Cirigliano had 278 residents. In 1991 it had 532.",
+    "The town has built a visit around nature and Slow Food and calls itself the Borgo del Benessere, the village of wellbeing.",
+    "In April 2026 a plan shared with Aliano, Accettura, Gorgoglione and Stigliano won national support. It joins care for older people with work for the young. The board is imagined. What is written on it is real."
+   ],
+   "it": [
+    "Il paese oggi",
+    "All’inizio del 2026 Cirigliano contava 278 residenti. Nel 1991 ne aveva 532.",
+    "Il Comune ha costruito un’esperienza di visita intorno alla natura e a Slow Food e si definisce Borgo del Benessere.",
+    "Nell’aprile 2026 un progetto condiviso con Aliano, Accettura, Gorgoglione e Stigliano ha ottenuto un sostegno nazionale. Unisce l’assistenza agli anziani al lavoro per i giovani. Il cartello è immaginato. Quello che c’è scritto è vero."
+   ]
+  },
+  {
+   "id": "flight",
+   "en": [
+    "South, past Rome and Naples, to the instep of the Italian boot.",
+    "This is Basilicata. The Romans called it Lucania.",
+    "Rivers run down from the Apennines to the Ionian Sea, and old roads climbed beside them.",
+    "Above the valley of the Sauro, 656 metres up, sits Cirigliano."
+   ],
+   "it": [
+    "Verso sud, oltre Roma e Napoli, fino al collo del piede dello Stivale.",
+    "Questa è la Basilicata. I Romani la chiamavano Lucania.",
+    "Dagli Appennini i fiumi scendono verso il Mar Ionio, e accanto a loro salivano le antiche strade.",
+    "Sopra la valle del Sauro, a 656 metri d’altezza, sorge Cirigliano."
+   ]
+  }
+ ]
+}

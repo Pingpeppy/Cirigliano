@@ -1,0 +1,9 @@
+# backups and working files
+*.bak*
+sample/
+narration/audio/
+__pycache__/
+.wrangler/
+# secrets never belong here
+.env*
+*elevenlabs-key*

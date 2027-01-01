@@ -1,0 +1,487 @@
+{
+ "voice": {
+  "en": "RiFSgMZdg6attl0uys33",
+  "it": "RiFSgMZdg6attl0uys33"
+ },
+ "model": "eleven_multilingual_v2",
+ "speed": 0.95,
+ "stability": 0.5,
+ "clips": {
+  "en": {
+   "stop1": [
+    "stop1-0.mp3",
+    "stop1-1.mp3",
+    "stop1-2.mp3"
+   ],
+   "stop2": [
+    "stop2-0.mp3",
+    "stop2-1.mp3",
+    "stop2-2.mp3"
+   ],
+   "stop3": [
+    "stop3-0.mp3",
+    "stop3-1.mp3",
+    "stop3-2.mp3"
+   ],
+   "stop4": [
+    "stop4-0.mp3",
+    "stop4-1.mp3",
+    "stop4-2.mp3"
+   ],
+   "stop5": [
+    "stop5-0.mp3",
+    "stop5-1.mp3",
+    "stop5-2.mp3"
+   ],
+   "stop6": [
+    "stop6-0.mp3",
+    "stop6-1.mp3",
+    "stop6-2.mp3"
+   ],
+   "stop7": [
+    "stop7-0.mp3",
+    "stop7-1.mp3",
+    "stop7-2.mp3"
+   ],
+   "stop8": [
+    "stop8-0.mp3",
+    "stop8-1.mp3",
+    "stop8-2.mp3",
+    "stop8-3.mp3"
+   ],
+   "stop9": [
+    "stop9-0.mp3",
+    "stop9-1.mp3",
+    "stop9-2.mp3"
+   ],
+   "gate": [
+    "gate-0.mp3",
+    "gate-1.mp3"
+   ],
+   "mosaic": [
+    "mosaic-0.mp3",
+    "mosaic-1.mp3"
+   ],
+   "bakery": [
+    "bakery-0.mp3",
+    "bakery-1.mp3",
+    "bakery-2.mp3"
+   ],
+   "dolia": [
+    "dolia-0.mp3",
+    "dolia-1.mp3",
+    "dolia-2.mp3"
+   ],
+   "shrine": [
+    "shrine-0.mp3",
+    "shrine-1.mp3"
+   ],
+   "tavern": [
+    "tavern-0.mp3",
+    "tavern-1.mp3"
+   ],
+   "cross": [
+    "cross-0.mp3",
+    "cross-1.mp3"
+   ],
+   "font": [
+    "font-0.mp3",
+    "font-1.mp3",
+    "font-2.mp3"
+   ],
+   "quarry": [
+    "quarry-0.mp3",
+    "quarry-1.mp3"
+   ],
+   "aia": [
+    "aia-0.mp3",
+    "aia-1.mp3"
+   ],
+   "grotta": [
+    "grotta-0.mp3",
+    "grotta-1.mp3",
+    "grotta-2.mp3",
+    "grotta-3.mp3"
+   ],
+   "camp": [
+    "camp-0.mp3",
+    "camp-1.mp3"
+   ],
+   "slide": [
+    "slide-0.mp3",
+    "slide-1.mp3"
+   ],
+   "castle": [
+    "castle-0.mp3",
+    "castle-1.mp3",
+    "castle-2.mp3"
+   ],
+   "chapel": [
+    "chapel-0.mp3",
+    "chapel-1.mp3"
+   ],
+   "supper": [
+    "supper-0.mp3",
+    "supper-1.mp3"
+   ],
+   "straw": [
+    "straw-0.mp3",
+    "straw-1.mp3",
+    "straw-2.mp3"
+   ],
+   "name": [
+    "name-0.mp3",
+    "name-1.mp3",
+    "name-2.mp3",
+    "name-3.mp3"
+   ],
+   "romeo": [
+    "romeo-0.mp3",
+    "romeo-1.mp3",
+    "romeo-2.mp3"
+   ],
+   "now": [
+    "now-0.mp3",
+    "now-1.mp3",
+    "now-2.mp3",
+    "now-3.mp3"
+   ],
+   "flight": [
+    "flight-0.mp3",
+    "flight-1.mp3",
+    "flight-2.mp3",
+    "flight-3.mp3"
+   ]
+  },
+  "it": {
+   "stop1": [
+    "stop1-0.mp3",
+    "stop1-1.mp3",
+    "stop1-2.mp3"
+   ],
+   "stop2": [
+    "stop2-0.mp3",
+    "stop2-1.mp3",
+    "stop2-2.mp3"
+   ],
+   "stop3": [
+    "stop3-0.mp3",
+    "stop3-1.mp3",
+    "stop3-2.mp3"
+   ],
+   "stop4": [
+    "stop4-0.mp3",
+    "stop4-1.mp3",
+    "stop4-2.mp3"
+   ],
+   "stop5": [
+    "stop5-0.mp3",
+    "stop5-1.mp3",
+    "stop5-2.mp3"
+   ],
+   "stop6": [
+    "stop6-0.mp3",
+    "stop6-1.mp3",
+    "stop6-2.mp3"
+   ],
+   "stop7": [
+    "stop7-0.mp3",
+    "stop7-1.mp3",
+    "stop7-2.mp3"
+   ],
+   "stop8": [
+    "stop8-0.mp3",
+    "stop8-1.mp3",
+    "stop8-2.mp3",
+    "stop8-3.mp3"
+   ],
+   "stop9": [
+    "stop9-0.mp3",
+    "stop9-1.mp3",
+    "stop9-2.mp3"
+   ],
+   "gate": [
+    "gate-0.mp3",
+    "gate-1.mp3"
+   ],
+   "mosaic": [
+    "mosaic-0.mp3",
+    "mosaic-1.mp3"
+   ],
+   "bakery": [
+    "bakery-0.mp3",
+    "bakery-1.mp3",
+    "bakery-2.mp3"
+   ],
+   "dolia": [
+    "dolia-0.mp3",
+    "dolia-1.mp3",
+    "dolia-2.mp3"
+   ],
+   "shrine": [
+    "shrine-0.mp3",
+    "shrine-1.mp3"
+   ],
+   "tavern": [
+    "tavern-0.mp3",
+    "tavern-1.mp3"
+   ],
+   "cross": [
+    "cross-0.mp3",
+    "cross-1.mp3"
+   ],
+   "font": [
+    "font-0.mp3",
+    "font-1.mp3",
+    "font-2.mp3"
+   ],
+   "quarry": [
+    "quarry-0.mp3",
+    "quarry-1.mp3"
+   ],
+   "aia": [
+    "aia-0.mp3",
+    "aia-1.mp3"
+   ],
+   "grotta": [
+    "grotta-0.mp3",
+    "grotta-1.mp3",
+    "grotta-2.mp3",
+    "grotta-3.mp3"
+   ],
+   "camp": [
+    "camp-0.mp3",
+    "camp-1.mp3"
+   ],
+   "slide": [
+    "slide-0.mp3",
+    "slide-1.mp3"
+   ],
+   "castle": [
+    "castle-0.mp3",
+    "castle-1.mp3",
+    "castle-2.mp3"
+   ],
+   "chapel": [
+    "chapel-0.mp3",
+    "chapel-1.mp3"
+   ],
+   "supper": [
+    "supper-0.mp3",
+    "supper-1.mp3"
+   ],
+   "straw": [
+    "straw-0.mp3",
+    "straw-1.mp3",
+    "straw-2.mp3"
+   ],
+   "name": [
+    "name-0.mp3",
+    "name-1.mp3",
+    "name-2.mp3",
+    "name-3.mp3"
+   ],
+   "romeo": [
+    "romeo-0.mp3",
+    "romeo-1.mp3",
+    "romeo-2.mp3"
+   ],
+   "now": [
+    "now-0.mp3",
+    "now-1.mp3",
+    "now-2.mp3",
+    "now-3.mp3"
+   ],
+   "flight": [
+    "flight-0.mp3",
+    "flight-1.mp3",
+    "flight-2.mp3",
+    "flight-3.mp3"
+   ]
+  }
+ },
+ "hash": {
+  "en/stop1-0.mp3": "ccfd6963d128",
+  "en/stop1-1.mp3": "b845a142624a",
+  "en/stop1-2.mp3": "090307ac3d78",
+  "en/stop2-0.mp3": "6482bd7c70cf",
+  "en/stop2-1.mp3": "542861ed013d",
+  "en/stop2-2.mp3": "fedaa63dd709",
+  "en/stop3-0.mp3": "9872af7cec0d",
+  "en/stop3-1.mp3": "6d108415b51f",
+  "en/stop3-2.mp3": "fd1cf3f187f5",
+  "en/stop4-0.mp3": "66376fe7aa19",
+  "en/stop4-1.mp3": "b075d792f9dc",
+  "en/stop4-2.mp3": "74d5214bb4e0",
+  "en/stop5-0.mp3": "078458cfc2f9",
+  "en/stop5-1.mp3": "10f8707592eb",
+  "en/stop5-2.mp3": "320d8c182358",
+  "en/stop6-0.mp3": "1047d2c66b16",
+  "en/stop6-1.mp3": "bbc1db14d056",
+  "en/stop6-2.mp3": "ff18ac009a93",
+  "en/stop7-0.mp3": "b2118c110045",
+  "en/stop7-1.mp3": "3bf1addf813f",
+  "en/stop7-2.mp3": "3c69815b2b00",
+  "en/stop8-0.mp3": "434761046e8d",
+  "en/stop8-1.mp3": "539225807484",
+  "en/stop8-2.mp3": "1d271e1d7826",
+  "en/stop8-3.mp3": "500a8ca011a5",
+  "en/stop9-0.mp3": "c6b72b00317c",
+  "en/stop9-1.mp3": "6891695ace49",
+  "en/stop9-2.mp3": "ceef05e09935",
+  "en/gate-0.mp3": "188d0aedf855",
+  "en/gate-1.mp3": "9e81498d93d0",
+  "en/mosaic-0.mp3": "24bf2315dcab",
+  "en/mosaic-1.mp3": "5c7170a5c976",
+  "en/bakery-0.mp3": "f4972c0fdac1",
+  "en/bakery-1.mp3": "c2db30e40927",
+  "en/bakery-2.mp3": "410ec4457e34",
+  "en/dolia-0.mp3": "4e3643982f92",
+  "en/dolia-1.mp3": "69c6175c85c1",
+  "en/dolia-2.mp3": "b189e5101361",
+  "en/shrine-0.mp3": "90a1ba06e887",
+  "en/shrine-1.mp3": "77e3aeda3ac9",
+  "en/tavern-0.mp3": "4836dac84547",
+  "en/tavern-1.mp3": "32c7a75e89d6",
+  "en/cross-0.mp3": "9fea5be23cdd",
+  "en/cross-1.mp3": "8c51db03593e",
+  "en/font-0.mp3": "b91774af646d",
+  "en/font-1.mp3": "7f4e9ff9c29b",
+  "en/font-2.mp3": "0a36c498e0a2",
+  "en/quarry-0.mp3": "172f07ee5a61",
+  "en/quarry-1.mp3": "71194776a4ef",
+  "en/aia-0.mp3": "b9b53b45857d",
+  "en/aia-1.mp3": "2310aa1d06d8",
+  "en/grotta-0.mp3": "54f9afe161ea",
+  "en/grotta-1.mp3": "a6419ac3ca8c",
+  "en/grotta-2.mp3": "6cd7cd34dcca",
+  "en/grotta-3.mp3": "cfac1fd4c6f4",
+  "en/camp-0.mp3": "a5cd6e27cf44",
+  "en/camp-1.mp3": "1b20aa98d3ee",
+  "en/slide-0.mp3": "3572dcd10a90",
+  "en/slide-1.mp3": "37951f83588a",
+  "en/castle-0.mp3": "7f6b94bd4545",
+  "en/castle-1.mp3": "8305d23b8b1b",
+  "en/castle-2.mp3": "edee1fbe0aa3",
+  "en/chapel-0.mp3": "431cf989e57c",
+  "en/chapel-1.mp3": "fde25a8ad96a",
+  "en/supper-0.mp3": "60e9ae5452d5",
+  "en/supper-1.mp3": "27063194a47a",
+  "en/straw-0.mp3": "2aa5ba34d909",
+  "en/straw-1.mp3": "06fb4ba9df1a",
+  "en/straw-2.mp3": "4345952a9bf6",
+  "en/name-0.mp3": "895a08261d4e",
+  "en/name-1.mp3": "401bdd07833b",
+  "en/name-2.mp3": "ea00e0f3ffaf",
+  "en/name-3.mp3": "e53032603733",
+  "en/romeo-0.mp3": "b4d009ced00a",
+  "en/romeo-1.mp3": "1a43e55258ab",
+  "en/romeo-2.mp3": "c5774927566c",
+  "en/now-0.mp3": "52eab66fc9a0",
+  "en/now-1.mp3": "cbf48346e221",
+  "en/now-2.mp3": "4e979b0b53b6",
+  "en/now-3.mp3": "9170de41b31c",
+  "en/flight-0.mp3": "53277a1140a7",
+  "en/flight-1.mp3": "5fcc40b722f5",
+  "en/flight-2.mp3": "cb817ea2e009",
+  "en/flight-3.mp3": "f61cb7b8d750",
+  "it/stop1-0.mp3": "a3e45e6d1e61",
+  "it/stop1-1.mp3": "351e79e28ffd",
+  "it/stop1-2.mp3": "9120d79df3bb",
+  "it/stop2-0.mp3": "15200c47d748",
+  "it/stop2-1.mp3": "8cf18c00cbf6",
+  "it/stop2-2.mp3": "3ffc156d2fec",
+  "it/stop3-0.mp3": "e18575b4c204",
+  "it/stop3-1.mp3": "51e685f601c3",
+  "it/stop3-2.mp3": "8f5aefecf3e7",
+  "it/stop4-0.mp3": "226283de8343",
+  "it/stop4-1.mp3": "628f57fc0ef9",
+  "it/stop4-2.mp3": "e5be3bb5c075",
+  "it/stop5-0.mp3": "73496fd79b7f",
+  "it/stop5-1.mp3": "9a394e2f4c24",
+  "it/stop5-2.mp3": "b91b514cbe6d",
+  "it/stop6-0.mp3": "3a22d60dc892",
+  "it/stop6-1.mp3": "82d47af36b1c",
+  "it/stop6-2.mp3": "fd0c565c981e",
+  "it/stop7-0.mp3": "cef6240d29a6",
+  "it/stop7-1.mp3": "379f83a27f77",
+  "it/stop7-2.mp3": "0af6e8c9d2dc",
+  "it/stop8-0.mp3": "6928bdf20aaf",
+  "it/stop8-1.mp3": "c33f59be0a0d",
+  "it/stop8-2.mp3": "a446a579a2da",
+  "it/stop8-3.mp3": "5e6371ecb0d3",
+  "it/stop9-0.mp3": "5a3b15c744ef",
+  "it/stop9-1.mp3": "42ddf824e001",
+  "it/stop9-2.mp3": "0e2d6e97ca44",
+  "it/gate-0.mp3": "13ecaf17be3a",
+  "it/gate-1.mp3": "54b2fdacab14",
+  "it/mosaic-0.mp3": "afcbe6e49707",
+  "it/mosaic-1.mp3": "9bfba5fd9dd6",
+  "it/bakery-0.mp3": "11ec70479fe6",
+  "it/bakery-1.mp3": "9899e6be054b",
+  "it/bakery-2.mp3": "532cc2429a7b",
+  "it/dolia-0.mp3": "f1bcf069dd26",
+  "it/dolia-1.mp3": "0a116746fec3",
+  "it/dolia-2.mp3": "916e52ec7539",
+  "it/shrine-0.mp3": "ea2a5e9bc328",
+  "it/shrine-1.mp3": "04ccdada9f07",
+  "it/tavern-0.mp3": "5729f96f0700",
+  "it/tavern-1.mp3": "36de9dbd6d31",
+  "it/cross-0.mp3": "2fafdbabc93b",
+  "it/cross-1.mp3": "d8f840631f3d",
+  "it/font-0.mp3": "974b8f6e9501",
+  "it/font-1.mp3": "b1d16f13b91d",
+  "it/font-2.mp3": "bf45faafe6f1",
+  "it/quarry-0.mp3": "21cfac353d9e",
+  "it/quarry-1.mp3": "372652eb61bd",
+  "it/aia-0.mp3": "58eb1d64527a",
+  "it/aia-1.mp3": "573df72793ff",
+  "it/grotta-0.mp3": "8bb7b5d285a7",
+  "it/grotta-1.mp3": "c90ccab97383",
+  "it/grotta-2.mp3": "09848f38d26d",
+  "it/grotta-3.mp3": "f44ebd2ee92d",
+  "it/camp-0.mp3": "4cb6ac91f529",
+  "it/camp-1.mp3": "ab14a8ba1958",
+  "it/slide-0.mp3": "9d4ba97bfdb0",
+  "it/slide-1.mp3": "032c76691263",
+  "it/castle-0.mp3": "8870e5c77493",
+  "it/castle-1.mp3": "f8a4db1585e4",
+  "it/castle-2.mp3": "64a8ec24c37e",
+  "it/chapel-0.mp3": "9f732645420a",
+  "it/chapel-1.mp3": "e0d7035d171c",
+  "it/supper-0.mp3": "5b87f205a4b6",
+  "it/supper-1.mp3": "573e6d85d5f7",
+  "it/straw-0.mp3": "cab4b6262f39",
+  "it/straw-1.mp3": "d01d143c9188",
+  "it/straw-2.mp3": "8773f5925316",
+  "it/name-0.mp3": "47e49656ad54",
+  "it/name-1.mp3": "7d06e2df2db5",
+  "it/name-2.mp3": "636d306f8c7e",
+  "it/name-3.mp3": "79111c058e86",
+  "it/romeo-0.mp3": "3dc7a29ce3bb",
+  "it/romeo-1.mp3": "515007bb8dda",
+  "it/romeo-2.mp3": "e82552e9923b",
+  "it/now-0.mp3": "a3ebcaada54e",
+  "it/now-1.mp3": "16ba0299ea5b",
+  "it/now-2.mp3": "8a28a37a3f6e",
+  "it/now-3.mp3": "8878707755ba",
+  "it/flight-0.mp3": "a3f6e0633c5b",
+  "it/flight-1.mp3": "0e25a39dbb19",
+  "it/flight-2.mp3": "96ead41caf32",
+  "it/flight-3.mp3": "8e31d9471bf6"
+ },
+ "flightSeconds": {
+  "en": [
+   4.85,
+   4.15,
+   6.35,
+   5.71
+  ],
+  "it": [
+   5.15,
+   4.59,
+   6.41,
+   6.03
+  ]
+ }
+}
